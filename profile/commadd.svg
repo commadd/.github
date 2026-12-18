@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="348" viewBox="0 0 1200 348" role="img" aria-labelledby="title desc">
+<title id="title">COMMADD</title>
+<desc id="desc">커마드 글자 옆에서 웹 브라우저와 스마트폰이 웃고 있고, 그 사이에 작은 별이 반짝입니다.</desc>
+<defs>
+  <clipPath id="canvas"><rect width="1200" height="348" rx="28"/></clipPath>
+  <pattern id="paper" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#9185dc" opacity=".32"/></pattern>
+  <linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#211945"/><stop offset="1" stop-color="#3c2d85"/></linearGradient>
+</defs>
+<g clip-path="url(#canvas)">
+  <rect width="1200" height="348" fill="url(#sky)"/>
+  <path fill="url(#paper)" d="M563 0H1200V348H670Q499 214 563 0"/>
+  <g fill="none" stroke="#7d6ce1" stroke-width="2">
+    <ellipse cx="937" cy="186" rx="451" ry="124" transform="rotate(-26 937 186)" opacity=".53"/>
+    <ellipse cx="896" cy="182" rx="407" ry="149" transform="rotate(16 896 182)" opacity=".3"/>
+  </g>
+  <path d="M396 367Q540 332 625 311C739 280 764 303 846 274C991 222 1051 311 1215 191V365" fill="#5b47bc"/>
+  <path d="M565 367C799 322 793 286 944 308C1044 322 1118 277 1210 255V364" fill="#8066f3"/>
+  <g fill="#fff">
+    <path d="M622 66Q623 82 639 83Q623 84 622 100Q621 84 605 83Q621 82 622 66M1126 118Q1127 130 1139 131Q1127 132 1126 144Q1125 132 1113 131Q1125 130 1126 118"/>
+    <circle cx="694" cy="51" r="3"/><circle cx="1100" cy="64" r="3"/><circle cx="589" cy="274" r="3.4"/><circle cx="1152" cy="216" r="3.6"/>
+  </g>
+  <path d="M1070 52L1085 34M1081 70L1104 66M1060 42L1062 25" fill="none" stroke="#e2fc7a" stroke-linecap="round" stroke-width="5"/>
+  <!-- Geometric lettering, drawn as paths for consistent rendering. -->
+  <g fill="#fff" fill-rule="evenodd" transform="translate(65 127) scale(.97)">
+    <path d="M77 24L59 33C50 12 21 18 21 42S50 72 59 51L77 60C62 97 0 92 0 42S62-13 77 24Z"/>
+    <path d="M123 0C180 0 180 84 123 84S66 0 123 0ZM123 19C95 19 95 65 123 65S151 19 123 19Z"/>
+    <path id="m" d="M173 82V2H197L217 46L237 2H260V82H240V37L224 73H210L193 37V82Z"/>
+    <path d="M270 82V2H294L314 46L334 2H357V82H337V37L321 73H307L290 37V82Z"/>
+    <path d="M361 82L391 2H415L445 82H422L417 67H389L384 82ZM394 50H412L403 23Z"/>
+    <path d="M449 2H480C538 2 538 82 480 82H449ZM470 20V64H480C509 64 509 20 480 20Z"/>
+    <path d="M530 2H561C619 2 619 82 561 82H530ZM551 20V64H561C590 64 590 20 561 20Z"/>
+  </g>
+  <path d="M416 232Q493 214 615 225Q621 227 615 230Q512 228 423 241Q410 243 416 232" fill="#dcfa75"/>
+  <!-- Browser -->
+  <g transform="translate(711 79) rotate(-8 141 97)" stroke="#181433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="7" y="12" width="285" height="191" rx="22" fill="#191537"/>
+    <rect width="285" height="191" rx="22" fill="#f9f8ff"/>
+    <path d="M0 43V22Q0 0 22 0H263Q285 0 285 22V43Z" fill="#bba9ff"/>
+    <g fill="#181433" stroke="none"><circle cx="24" cy="22" r="5"/><circle cx="41" cy="22" r="5"/><circle cx="58" cy="22" r="5"/></g>
+    <path d="M215 22H259" stroke-width="5"/>
+    <g fill="#1c1735" stroke="none">
+      <rect x="111" y="81" width="14" height="31" rx="7"/>
+      <rect x="160" y="81" width="14" height="31" rx="7"/>
+      <ellipse cx="91" cy="124" rx="14" ry="7" fill="#ffa8a3"/>
+      <ellipse cx="194" cy="124" rx="14" ry="7" fill="#ffa8a3"/>
+    </g>
+    <path d="M113 132C125 161 160 161 172 132" fill="none" stroke-width="8"/>
+    <path d="M69 86L44 111L69 136M218 86L243 111L218 136" fill="none" stroke="#9071f0" stroke-width="10"/>
+  </g>
+  <!-- Phone -->
+  <g transform="translate(955 113) rotate(12 68 100)" stroke="#181433" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="6" y="6" width="129" height="197" rx="28" fill="#151332"/>
+    <rect width="129" height="197" rx="28" fill="#74eace"/>
+    <rect x="45" y="12" width="39" height="9" rx="5" fill="#181433" stroke="none"/>
+    <path d="M26 82Q34 65 43 82M86 82Q95 65 103 82M54 94Q64 106 74 94" fill="none" stroke-width="6"/>
+    <rect x="24" y="128" width="81" height="37" rx="19" fill="#fff" stroke-width="4.5"/>
+    <circle cx="85" cy="146.5" r="12" fill="#7257e7" stroke-width="3"/>
+    <path d="M45 183H84" stroke-width="4"/>
+  </g>
+  <!-- Spark and cursor -->
+  <g stroke="#1a1534" stroke-linejoin="round">
+    <path d="M991 18C1001 59 1011 66 1044 72C1009 81 1000 90 992 122C984 87 975 79 940 72C976 64 985 53 991 18Z" fill="#deff6c" stroke-width="5"/>
+    <path d="M718 217L810 252L773 263L800 300L775 317L748 277L727 308Z" fill="#191539" stroke-width="6" transform="translate(3 4)"/>
+    <path d="M718 217L810 252L773 263L800 300L775 317L748 277L727 308Z" fill="#ffaf89" stroke-width="6"/>
+  </g>
+  <path d="M692 208L669 199M700 191L686 168M687 224L665 230" stroke="#f9f5ff" stroke-linecap="round" stroke-width="5"/>
+</g>
+</svg>
